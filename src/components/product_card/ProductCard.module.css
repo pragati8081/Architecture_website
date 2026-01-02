@@ -1,0 +1,15 @@
+.container {
+    background-color: var(--clr-secondary);
+}
+
+.container > img {
+    width: 100%;
+}
+.textSection {
+    padding: 1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+.textSection p {
+    color: var(--clr-accent);
+}
